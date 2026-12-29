@@ -1,0 +1,29 @@
+
+MY RESUME
+
+Name: Tanisha D
+
+Department: Information Technology
+
+College: Prathyusha Engineering College
+
+Year: Second Year
+
+Skills:
+- HTML
+- CSS
+- Java
+- Basic Python
+
+Career Objective:
+To become a successful IT professional
+and improve my technical skills.
+
+Interests:
+- Web Development
+- Learning New Technologies
+- Programming
+
+Location: Tamil Nadu, India
+
+Email: yourmail@gmail.com
